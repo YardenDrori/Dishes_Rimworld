@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Defs>
+  <RecipeDef>
+    <defName>Dishes_MakeCup</defName>
+    <label>make pint</label>
+    <description>Craft a wooden cup for drinking.</description>
+    <jobString>making pint.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>1400</workAmount>
+    <targetCountAdjustment>1</targetCountAdjustment>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <products>
+      <Dishes_CupClean>1</Dishes_CupClean>
+    </products>
+    <recipeUsers>
+      <li>CraftingSpot</li>
+      <li>ElectricSmithy</li>
+      <li>FueledSmithy</li>
+    </recipeUsers>
+    <displayPriority>1</displayPriority>
+  </RecipeDef>
+</Defs>

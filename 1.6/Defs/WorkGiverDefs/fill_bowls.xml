@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>Dishes_FillBowls</defName>
+    <label>refill bowls</label>
+    <giverClass>Dishes.WorkGiver_FillBowls</giverClass>
+    <workType>Cooking</workType>
+    <priorityInType>300</priorityInType>
+    <verb>stock up </verb>
+    <gerund>stocking up</gerund>
+  </WorkGiverDef>
+</Defs>

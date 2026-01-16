@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Dishes_CupClean</defName>
+    <label>pint</label>
+    <description>A clean wooden cup used for drinking.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Vanilla/Dishes_CupClean</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>FoodMeals</li>
+    </thingCategories>
+    <resourceReadoutPriority>Last</resourceReadoutPriority>
+    <statBases>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <MarketValue>0.1</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0.8</Flammability>
+      <MaxHitPoints>20</MaxHitPoints>
+    </statBases>
+    <pathCost>14</pathCost>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Dishes_CupDirty</defName>
+    <label>dirty pint</label>
+    <description>A dirty cup that needs to be washed before it can be used again.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Vanilla/Dishes_CupDirty</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>FoodMeals</li>
+    </thingCategories>
+    <resourceReadoutPriority>Last</resourceReadoutPriority>
+    <statBases>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <MarketValue>0.1</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0.8</Flammability>
+      <MaxHitPoints>20</MaxHitPoints>
+      <Beauty>-8</Beauty>
+    </statBases>
+    <pathCost>14</pathCost>
+  </ThingDef>
+</Defs>

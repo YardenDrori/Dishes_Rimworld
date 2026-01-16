@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Dishes_PlateClean</defName>
+    <label>bowl</label>
+    <description>A clean wooden bowl used for eating meals.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Vanilla/Dishes_BowlClean</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <stackLimit>10</stackLimit>
+    <thingCategories>
+      <li>FoodMeals</li>
+    </thingCategories>
+    <resourceReadoutPriority>Last</resourceReadoutPriority>
+    <statBases>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <MarketValue>0.1</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0.8</Flammability>
+      <MaxHitPoints>25</MaxHitPoints>
+    </statBases>
+    <pathCost>14</pathCost>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>Dishes_PlateDirty</defName>
+    <label>dirty bowl</label>
+    <description>A dirty bowl that needs to be washed before it can be used again.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Vanilla/Dishes_BowlDirty</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <stackLimit>10</stackLimit>
+    <thingCategories>
+      <li>FoodMeals</li>
+    </thingCategories>
+    <resourceReadoutPriority>Last</resourceReadoutPriority>
+    <statBases>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <MarketValue>0.1</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>0.8</Flammability>
+      <MaxHitPoints>25</MaxHitPoints>
+      <Beauty>-8</Beauty>
+    </statBases>
+    <pathCost>14</pathCost>
+  </ThingDef>
+</Defs>

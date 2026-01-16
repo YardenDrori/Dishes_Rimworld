@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Job strings -->
+  <Dishes_JobString_WashingDishes>Doing the dishes</Dishes_JobString_WashingDishes>
+  <Dishes_JobString_StockingBowls>Stocking up bowls</Dishes_JobString_StockingBowls>
+
+  <!-- Messages -->
+  <Dishes_Message_NoWater>No water available for washing dishes</Dishes_Message_NoWater>
+  <Dishes_Message_NoBowlsInStorage>No bowls in storage</Dishes_Message_NoBowlsInStorage>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Defs>
+  <RecipeDef>
+    <defName>Dishes_MakePlate</defName>
+    <label>make bowl</label>
+    <description>Craft a wooden bowl for eating meals.</description>
+    <jobString>making bowl.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workAmount>1200</workAmount>
+    <targetCountAdjustment>1</targetCountAdjustment>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <products>
+      <Dishes_PlateClean>1</Dishes_PlateClean>
+    </products>
+    <recipeUsers>
+      <li>CraftingSpot</li>
+      <li>ElectricSmithy</li>
+      <li>FueledSmithy</li>
+    </recipeUsers>
+    <displayPriority>1</displayPriority>
+  </RecipeDef>
+</Defs>

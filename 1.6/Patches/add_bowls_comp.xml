@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ElectricStove"]/comps</xpath>
+    <value>
+      <li Class="Dishes.CompProperties_BowlStorage">
+        <capacity>20</capacity>
+        <dishType>Dishes_PlateClean</dishType>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="FueledStove"]/comps</xpath>
+    <value>
+      <li Class="Dishes.CompProperties_BowlStorage">
+        <capacity>20</capacity>
+        <dishType>Dishes_PlateClean</dishType>
+      </li>
+    </value>
+  </Operation>
+  <!-- campfire -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Campfire"]/comps</xpath>
+    <value>
+      <li Class="Dishes.CompProperties_BowlStorage">
+        <capacity>10</capacity>
+        <dishType>Dishes_PlateClean</dishType>
+      </li>
+    </value>
+  </Operation>
+  <!-- paste dispenser -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="NutrientPasteDispenser"]/comps</xpath>
+    <value>
+      <li Class="Dishes.CompProperties_BowlStorage">
+        <capacity>40</capacity>
+        <dishType>Dishes_PlateClean</dishType>
+      </li>
+    </value>
+  </Operation>
+  <!-- Brewery -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <!-- Add comps element if it doesn't exist -->
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Brewery"][not(comps)]</xpath>
+        <value>
+          <comps/>
+        </value>
+      </li>
+      <!-- Add our comp to the comps element -->
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Brewery"]/comps</xpath>
+        <value>
+          <li Class="Dishes.CompProperties_BowlStorage">
+            <capacity>25</capacity>
+            <dishType>Dishes_CupClean</dishType>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

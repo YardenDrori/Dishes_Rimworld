@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>Dishes_WorkDishwasher</defName>
+    <label>do the dishes</label>
+    <giverClass>Dishes.WorkGiver_DoBill_WashDishes</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>100</priorityInType>
+    <fixedBillGiverDefs>
+      <li>Dishes_NeolithicDishWasher</li>
+      <li>Dishes_IndustrialDishWasher</li>
+    </fixedBillGiverDefs>
+    <verb>do the dishes at</verb>
+    <gerund>doing the dishes at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>false</prioritizeSustains>
+  </WorkGiverDef>
+</Defs>

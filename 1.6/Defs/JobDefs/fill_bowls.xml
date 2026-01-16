@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<Defs>
+  <JobDef>
+    <defName>Dishes_FillBowl</defName>
+    <driverClass>Dishes.JobDriver_FillBowl</driverClass>
+    <reportString>Stocking up bowls.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+</Defs>
