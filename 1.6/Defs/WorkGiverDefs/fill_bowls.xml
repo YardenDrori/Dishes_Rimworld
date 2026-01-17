@@ -5,7 +5,7 @@
     <label>refill bowls</label>
     <giverClass>Dishes.WorkGiver_FillBowls</giverClass>
     <workType>Cooking</workType>
-    <priorityInType>300</priorityInType>
+    <priorityInType>900</priorityInType>
     <verb>stock up </verb>
     <gerund>stocking up</gerund>
   </WorkGiverDef>

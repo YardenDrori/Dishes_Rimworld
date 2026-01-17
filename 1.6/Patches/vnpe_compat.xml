@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only apply if VNPE is loaded -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Nutrient Paste Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Nutrient Paste Tap -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VNPE_NutrientPasteTap"]/comps</xpath>
+          <value>
+            <li Class="Dishes.CompProperties_BowlStorage">
+              <capacity>40</capacity>
+              <dishType>Dishes_PlateClean</dishType>
+            </li>
+          </value>
+        </li>
+        <!-- Nutrient Paste Feeder -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VNPE_NutrientPasteFeeder"]/comps</xpath>
+          <value>
+            <li Class="Dishes.CompProperties_BowlStorage">
+              <capacity>40</capacity>
+              <dishType>Dishes_PlateClean</dishType>
+            </li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

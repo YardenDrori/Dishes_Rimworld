@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[@Name="CookMealBase"]</xpath>
+    <value>
+      <workerClass>Dishes.RecipeWorker_CookMealDishes</workerClass>
+    </value>
+  </Operation>
+</Patch>

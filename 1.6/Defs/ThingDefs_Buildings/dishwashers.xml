@@ -10,7 +10,7 @@
     <building>
       <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
     </building>
-    <thingClass>Building_WorkTable</thingClass>
+    <thingClass>Dishes.DishWashers</thingClass>
     <graphicData>
       <texPath>Things/Building/Production/Dishes_Dishwasher</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -75,7 +75,7 @@
     <building>
       <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
     </building>
-    <thingClass>Building_WorkTable</thingClass>
+    <thingClass>Dishes.DishWashers</thingClass>
     <graphicData>
       <texPath>Things/Building/Production/Dishes_KitchenSink/Dishes_KitchenSink</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

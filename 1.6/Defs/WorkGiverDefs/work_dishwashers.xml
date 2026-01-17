@@ -4,8 +4,8 @@
     <defName>Dishes_WorkDishwasher</defName>
     <label>do the dishes</label>
     <giverClass>Dishes.WorkGiver_DoBill_WashDishes</giverClass>
-    <workType>Crafting</workType>
-    <priorityInType>100</priorityInType>
+    <workType>Cooking</workType>
+    <priorityInType>800</priorityInType>
     <fixedBillGiverDefs>
       <li>Dishes_NeolithicDishWasher</li>
       <li>Dishes_IndustrialDishWasher</li>
