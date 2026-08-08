@@ -63,7 +63,7 @@
   <!-- Medieval Overhaul lite ovens (optional mod) -->
   <Operation Class="PatchOperationFindMod">
     <mods>
-      <li>Medieval Overhaul lite</li>
+      <li>Medieval Overhaul Lite</li>
     </mods>
     <match Class="PatchOperationSequence">
       <operations>
@@ -88,6 +88,36 @@
           </value>
         </li>
       </operations>
+    </match>
+  </Operation>
+  <!-- Vanilla Cooking Expanded grill (optional mod) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VCE_Grill"]/comps</xpath>
+      <value>
+        <li Class="Dishes.CompProperties_BowlStorage">
+          <capacity>20</capacity>
+          <dishType>Dishes_PlateClean</dishType>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <!-- Vanilla Cooking Expanded - Sushi prep table (optional mod) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded - Sushi</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VCE_SushiPrepTable"]/comps</xpath>
+      <value>
+        <li Class="Dishes.CompProperties_BowlStorage">
+          <capacity>20</capacity>
+          <dishType>Dishes_PlateClean</dishType>
+        </li>
+      </value>
     </match>
   </Operation>
 </Patch>
