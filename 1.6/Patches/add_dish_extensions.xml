@@ -1,0 +1,357 @@
+<?xml version="1.0"?>
+<Patch>
+  <!-- ==========Bowls========== -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealSimple"][not(modExtensions)]</xpath>
+        <value>
+          <modExtensions/>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealSimple"]/modExtensions</xpath>
+        <value>
+          <li Class="Dishes.GiveBowlOnIngest"/>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealFine"][not(modExtensions)]</xpath>
+        <value>
+          <modExtensions/>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealFine"]/modExtensions</xpath>
+        <value>
+          <li Class="Dishes.GiveBowlOnIngest"/>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealLavish"][not(modExtensions)]</xpath>
+        <value>
+          <modExtensions/>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MealLavish"]/modExtensions</xpath>
+        <value>
+          <li Class="Dishes.GiveBowlOnIngest"/>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+  <!-- ==========Cups========== -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Beer"][not(modExtensions)]</xpath>
+        <value>
+          <modExtensions/>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Beer"]/modExtensions</xpath>
+        <value>
+          <li Class="Dishes.GiveCupOnIngest"/>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+  <!-- ==========Vanilla Cooking Expanded (optional mod) — bowls========== -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Cooking Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleBake"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleBake"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineBake"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineBake"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishBake"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishBake"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetBake"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetBake"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleDessert"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleDessert"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineDessert"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineDessert"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishDessert"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishDessert"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetDessert"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetDessert"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_MealGourmet"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_MealGourmet"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_SimpleGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedSimpleGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedSimpleGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_FineGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedFineGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedFineGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_LavishGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedLavishGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedLavishGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_GourmetGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedGourmetGrill"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_RuinedGourmetGrill"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupSimple"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupSimple"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupFine"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupFine"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupLavish"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupLavish"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupGourmet"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VCE_CookedSoupGourmet"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveBowlOnIngest"/>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- ==========Medieval Overhaul Lite (optional mod) — cups========== -->
+  <!-- VFEM2_Wine is defined by MOL, which reuses the VFE Medieval 2 defName for compatibility. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul Lite</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VFEM2_Wine"][not(modExtensions)]</xpath>
+          <value>
+            <modExtensions/>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VFEM2_Wine"]/modExtensions</xpath>
+          <value>
+            <li Class="Dishes.GiveCupOnIngest"/>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
