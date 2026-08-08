@@ -15,11 +15,11 @@
     </thingCategories>
     <resourceReadoutPriority>Last</resourceReadoutPriority>
     <statBases>
-      <DeteriorationRate>1.0</DeteriorationRate>
+      <DeteriorationRate>3.0</DeteriorationRate>
       <MarketValue>0.1</MarketValue>
       <Mass>0.1</Mass>
       <Flammability>0.8</Flammability>
-      <MaxHitPoints>25</MaxHitPoints>
+      <MaxHitPoints>3</MaxHitPoints>
     </statBases>
     <pathCost>14</pathCost>
   </ThingDef>
