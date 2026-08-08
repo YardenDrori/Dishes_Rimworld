@@ -60,4 +60,34 @@
       </li>
     </operations>
   </Operation>
+  <!-- Medieval Overhaul lite ovens (optional mod) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul lite</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- MOL_ElectricOven -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MOL_ElectricOven"]/comps</xpath>
+          <value>
+            <li Class="Dishes.CompProperties_BowlStorage">
+              <capacity>20</capacity>
+              <dishType>Dishes_PlateClean</dishType>
+            </li>
+          </value>
+        </li>
+        <!-- MOL_FueledOven -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MOL_FueledOven"]/comps</xpath>
+          <value>
+            <li Class="Dishes.CompProperties_BowlStorage">
+              <capacity>20</capacity>
+              <dishType>Dishes_PlateClean</dishType>
+            </li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 </Patch>
