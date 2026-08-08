@@ -6,5 +6,8 @@
 
   <!-- Messages -->
   <Dishes_Message_NoWater>No water available for washing dishes</Dishes_Message_NoWater>
-  <Dishes_Message_NoBowlsInStorage>No bowls in storage</Dishes_Message_NoBowlsInStorage>
+  <!-- Nothing on the map to haul into a stove -->
+  <Dishes_Message_NoBowlsInStorage>No clean dishes in storage</Dishes_Message_NoBowlsInStorage>
+  <!-- The building itself has no dishes loaded, so it cannot cook -->
+  <Dishes_Message_NoBowlsLoaded>No clean dishes loaded</Dishes_Message_NoBowlsLoaded>
 </LanguageData>
